@@ -1,0 +1,60 @@
+body {
+    background-color: #ffffff; /* Le blanc pur */
+    color: #1a1a1a;           /* Un gris très foncé (presque noir) pour le texte */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header h1 {
+    color: #D32F2F; /* Le rouge pur */
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+@keyframes blink {
+    from { opacity: 1; }
+    to { opacity: 0.7; }
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+/* Container pour les logos */
+.social-container {
+    display: flex;
+    justify-content: center; /* Centre le groupe au milieu */
+    gap: 100px;              /* Crée l'espace entre YouTube (gauche) et TikTok (droite) */
+    margin-top: 20px;
+}
+
+/* Style des liens et logos */
+.social-link {
+    display: flex;
+    flex-direction: column;  /* Met le texte sous l'icône */
+    align-items: center;
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+
+.social-link:hover {
+    transform: scale(1.1);   /* Petit effet de zoom au survol */
+}
+
+.logo {
+    width: 40px; 
+    height: 40px; /* On précise la hauteur pour le SVG */
+    margin-bottom: 8px;
+}
